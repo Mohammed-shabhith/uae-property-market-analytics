@@ -1,0 +1,5 @@
+property_type,transactions,share_pct,median_price_aed,median_price_per_sqft,median_yield_pct
+Apartment,4324,72.3,1331500.0,1493.0,6.4
+Villa,793,13.3,4202000.0,1648.8,6.4
+Townhouse,630,10.5,2460500.0,1503.1,6.4
+Penthouse,235,3.9,4625000.0,2108.7,6.4

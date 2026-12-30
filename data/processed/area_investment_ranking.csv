@@ -1,0 +1,15 @@
+emirate,area,transactions,median_price_aed,median_price_per_sqft,median_annual_rent_aed,median_yield_pct,investor_share_pct,ppsf_growth_first_to_last_year_pct,investment_score
+Dubai,Jumeirah Village Circle,810,1368000.0,1288.0,96000.0,7.0,45.4,33.5,86.7
+Dubai,Business Bay,696,2140000.0,1903.1,131500.0,6.1,47.1,28.9,65.5
+Dubai,Dubai Marina,751,2349000.0,2129.4,137500.0,5.9,46.1,23.3,57.9
+Dubai,International City,370,774500.0,684.5,62750.0,8.2,45.4,14.4,54.9
+Sharjah,Muwaileh,225,710000.0,653.3,57500.0,7.9,46.7,15.8,47.4
+Dubai,Downtown Dubai,497,3269000.0,2785.0,166000.0,5.2,50.9,29.1,47.3
+Sharjah,Al Majaz,297,778000.0,720.3,57500.0,7.6,47.1,15.9,47.2
+Abu Dhabi,Yas Island,359,1550000.0,1481.2,99000.0,6.3,43.7,22.0,43.8
+Dubai,Dubai Hills Estate,423,2128000.0,1978.5,117500.0,5.5,37.8,25.4,42.4
+Dubai,Al Barsha,326,1425500.0,1279.4,99500.0,6.6,45.7,19.2,41.9
+Dubai,Deira,423,1048000.0,929.0,76000.0,7.4,46.3,8.1,39.6
+Abu Dhabi,Al Reem Island,288,1404500.0,1218.2,95250.0,6.7,39.6,17.6,39.2
+Dubai,Palm Jumeirah,223,3954000.0,3367.2,182500.0,4.6,46.2,31.2,31.8
+Dubai,Arabian Ranches,294,1782000.0,1579.4,95250.0,5.4,42.5,18.4,26.1

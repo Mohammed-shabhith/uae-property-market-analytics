@@ -1,0 +1,20 @@
+{
+  "raw_rows": 6045,
+  "duplicate_transactions_removed": 45,
+  "price_outliers_removed": 18,
+  "missing_rents_imputed": 138,
+  "clean_rows": 5982,
+  "period": "Jan 2023 – Dec 2026",
+  "total_transaction_value_aed_bn": 13.35,
+  "median_price_aed": 1689000,
+  "median_price_per_sqft_aed": 1531,
+  "median_gross_yield_pct": 6.4,
+  "investor_share_pct": 45.3,
+  "offplan_share_pct": 37.9,
+  "offplan_discount_vs_ready_pct": -2.9,
+  "metro_500m_premium_vs_over_5km_pct": 36.8,
+  "top_investment_area": "Jumeirah Village Circle",
+  "highest_yield_area": "International City",
+  "highest_yield_pct": 8.2,
+  "forecast_dec_2027_median_ppsf_aed": 1878
+}

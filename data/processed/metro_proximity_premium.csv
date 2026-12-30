@@ -1,0 +1,6 @@
+metro_band,transactions,median_price_per_sqft,premium_vs_over_5km_pct
+≤500 m,924,1828.0,36.8
+500 m–1 km,798,1700.0,27.2
+1–2 km,1167,1663.0,24.5
+2–5 km,1688,1498.0,12.1
+>5 km,1405,1336.0,0.0
